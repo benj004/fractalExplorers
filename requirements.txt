@@ -1,0 +1,10 @@
+# Core numerical + plotting stack
+numpy>=1.24
+matplotlib>=3.7
+
+# Performance (optional but strongly recommended)
+numba>=0.58
+
+# Interactive / exploratory workflow (optional)
+jupyter>=1.0
+ipykernel>=6.25
